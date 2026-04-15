@@ -1,0 +1,9 @@
+[workspace]
+members = ["contracts/dummy"]
+resolver = "2"
+
+[workspace.dependencies]
+soroban-sdk = { version = "=25.1.1" }
+
+[profile.release]
+overflow-checks = true
